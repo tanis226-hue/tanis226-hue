@@ -9,6 +9,7 @@ I turn business problems into working enterprise platforms, intelligent automati
 | Project | What it is | Status |
 |---|---|---|
 | [NBA Trade Machine](https://github.com/tanis226-hue/nba-trade-machine) | Rules engine that encodes the NBA's 2023 collective bargaining agreement as deterministic, auditable rules that check a trade and cite the controlling section | [Live](https://nbatmz.netlify.app) |
+| [OpsAdvisor](https://github.com/tanis226-hue/operator-agent) | AI-guided operations assessment built on Lean Six Sigma, from a Claude hackathon | [Working prototype](https://opsadvisor.netlify.app) · MIT |
 | [Time Value of Money Teaching Tools](https://github.com/tanis226-hue/tvm-teaching-tools) | Retirement calculator with a live instructor dashboard and a rent-versus-buy explorer for a Business Mathematics course | [Live](https://tvm-tools.netlify.app) · MIT |
 | [Portfolio site](https://github.com/tanis226-hue/david-tanis-portfolio) | Source for my personal site | [Live](https://tanis.zldagroup.com) |
 
